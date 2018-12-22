@@ -1,1 +1,1 @@
-Welcome to the server wiki!
+artoo server API 입니다.
