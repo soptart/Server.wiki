@@ -46,7 +46,7 @@
 
 <hr>
 
-  [개인 작품 조회](https://github.com/soptart/Server/wiki/%ED%9A%8C%EC%9B%90-%EA%B0%9C%EC%9D%B8-%EC%9E%91%ED%92%88-%EC%A1%B0%ED%9A%8C)
+  [개인 작품 조회*](https://github.com/soptart/Server/wiki/%ED%9A%8C%EC%9B%90-%EA%B0%9C%EC%9D%B8-%EC%9E%91%ED%92%88-%EC%A1%B0%ED%9A%8C)
 
   [좋아요 한 작품 목록 조회](https://github.com/soptart/Server/wiki/%ED%9A%8C%EC%9B%90-%EC%A0%80%EC%9E%A5-%EA%B7%B8%EB%A6%BC-%EC%A1%B0%ED%9A%8C)
 
