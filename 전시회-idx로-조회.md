@@ -12,6 +12,8 @@ Authorization : token
 
 
 ### 응답바디
+> 클라이언트 실제 사용데이터: d_idx, d_repimg_url
+
 ```json
 {
     "status": 200,
