@@ -6,7 +6,7 @@
 | ------ | ------------------------- | --------------------- |
 | Get    | /today                    | 오늘의 작품           |
 | Get    | /themes                   | 테마에 따른 작품 조회 |
-| Get    | /themes/details/{tag_idx} | 특정 테마 상세 조회   |
+| Get    | /themes/details/{t_idx} | 특정 테마 상세 조회   |
 
 
 
