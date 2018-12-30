@@ -18,7 +18,7 @@
 
   [작품 필터 검색]
 
-  [작품 별 상세보기]
+  [작품 별 상세보기](https://github.com/soptart/Server/wiki/%ED%8A%B9%EC%A0%95-%EB%AF%B8%EC%88%A0%EC%9E%91%ED%92%88-%EC%A1%B0%ED%9A%8C)
 
   [구매 페이지]
 
