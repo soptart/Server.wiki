@@ -54,8 +54,10 @@ Authorization : token
 
 
 #### display가 존재하지 않을 경우
+```json
 {
     "status": 404,
     "message": "컨텐츠가 존재하지 않습니다.",
     "data": null
 }
+```
