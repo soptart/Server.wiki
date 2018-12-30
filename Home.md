@@ -38,11 +38,12 @@
 
 ## User
 
-| 메소드 | 경로                       | 설명                     |
-| ------ | -------------------------- | ------------------------ |
-| Get    | /users/{user_idx}          | 개인 작품 조회           |
-| Get    | /users/{user_idx}/likes    | 좋아요 한 작품 목록 조회 |
-| Get    | /users/{user_idx}/purchase | 내 작품 구매 현황 조회   |
-| Get    | /users/{user_idx}/review   | 내 작품 리뷰 조회        |
-| Post   | /users                     | 회원 가입                |
-| Put    | /users/{user_idx}          | 회원 정보 수정           |
+| 메소드 | 경로                          | 설명                                |
+| ------ | ----------------------------- | ----------------------------------- |
+| Get    | /users/{user_idx}             | 개인 작품 조회                      |
+| Get    | /users/{user_idx}/likes       | 좋아요 한 작품 목록 조회            |
+| Get    | /users/{user_idx}/purchase    | 내 작품 구매 현황 조회              |
+| Get    | /users/{user_idx}/review      | 내 거래 작품 리뷰 조회              |
+| Post   | /users                        | 회원 가입                           |
+| Get    | /users/{user_idx}/description | 유저 소개란 조회                    |
+| Post   | /users/{user_idx}/description | 유저 소개란 삽입/수정               |
