@@ -1,5 +1,44 @@
 # URI
 
+* [로그인](https://github.com/soptart/Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
+* [알림]
+* 홈
+  * [오늘의 작품]
+  * [테마의 따른 작품 조회]
+  * [특정 테마 상세 조회]
+* 작품 
+  * [작품 전체 조회 /최신순]
+  * [작품 필터 검색]
+  * [작품 별 상세보기]
+  * [구매 페이지]
+  * [작품 내용 업로드]
+  * [작품 내용 수정]
+  * [작품 삭제]
+  * [작품 좋아요/취소]
+
+* 전시 
+  * [전시 메인 - 모든 전시 조회] (https://github.com/soptart/Server/wiki/%EC%A0%84%EC%8B%9C%ED%9A%8C-%EC%A1%B0%ED%9A%8C)
+  * [전시장 입장] (https://github.com/soptart/Server/wiki/%EC%A0%84%EC%8B%9C%ED%9A%8C-idx%EB%A1%9C-%EC%A1%B0%ED%9A%8C)
+  * [전시관람] (https://github.com/soptart/Server/wiki/%EC%A0%84%EC%8B%9C%EA%B4%80%EB%9E%8C)
+  * [전시신청서] (https://github.com/soptart/Server/wiki/%EC%A0%84%EC%8B%9C-%EC%8B%A0%EC%B2%AD%EC%84%9C-%EC%A1%B0%ED%9A%8C)
+  * [전시신청] (https://github.com/soptart/Server/wiki/%EC%A0%84%EC%8B%9C%EC%8B%A0%EC%B2%AD)
+  * [전시신청 취소] ()
+* 마이페이지
+  * [개인 작품 조회]
+  * [좋아요 한 작품 목록 조회]
+  * [내 작품 구매 현황 조회]
+  * [내 거래 작품 리뷰 조회]
+  * [회원 가입]
+  * [유저 소개란 조회]
+  * [유저 소개란 삽입/수정]
+  * [자주 묻는 질문 답변 / 이용약관 소개]
+
+
+
+
+
+
+
 ## [Login](https://github.com/soptart/Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 
 | 메소드 | 경로   | 설명   |
