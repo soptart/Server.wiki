@@ -1,10 +1,10 @@
 # URI
 
-## Login
+## [Login](https://github.com/soptart/Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 
 | 메소드 | 경로   | 설명   |
 | ------ | ------ | ------ |
-| Post   | /login | 로그인 |
+| Post   | /login  | 로그인 |
 
 ## Alarm
 
