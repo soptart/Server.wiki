@@ -22,7 +22,7 @@
   * [전시관람](https://github.com/soptart/Server/wiki/%EC%A0%84%EC%8B%9C%EA%B4%80%EB%9E%8C)
   * [전시신청서](https://github.com/soptart/Server/wiki/%EC%A0%84%EC%8B%9C-%EC%8B%A0%EC%B2%AD%EC%84%9C-%EC%A1%B0%ED%9A%8C)
   * [전시신청](https://github.com/soptart/Server/wiki/%EC%A0%84%EC%8B%9C%EC%8B%A0%EC%B2%AD)
-  * [전시신청 취소]()
+  * [전시신청 취소](https://github.com/soptart/Server/wiki/%EC%A0%84%EC%8B%9C%EC%8B%A0%EC%B2%AD-%EC%B7%A8%EC%86%8C)
 * 마이페이지
   * [개인 작품 조회]
   * [좋아요 한 작품 목록 조회]
