@@ -24,16 +24,16 @@
 
 
 
-## Display
+## Displays
 
-| 메소드 | 경로                   | 설명                        |
-| ------ | ---------------------- | --------------------------- |
-| Get    | /display               | 전시회 조회                 |
-| Get    | /display/{display_idx} | 전시회 관람                 |
-| Post   | /display               | 전시회 등록 (우선순위 낮음) |
-| Put    | /display/{display_idx} | 전시회 수정 (우선순위 낮음) |
-| Delete | /display/{display_idx} | 전시회 삭제 (우선순위 낮음) |
-
+| 메소드 | 경로                              | 설명                       |
+| ------ | --------------------------------- | -------------------------- |
+| Get    | /displays                         | 전시 메인 - 모든 전시 조회 |
+| Get    | /displays/{display_idx}           | 전시장 입장                |
+| Get    | /discontents/{display_idx}        | 전시관람                   |
+| Get    | /discontents/application          | 전시신청서                 |
+| Post   | /discontents                      | 전시신청                   |
+| Delete | /discontents/{displaycontent_idx} | 전시신청 취소              |
 
 
 ## User
