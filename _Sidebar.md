@@ -22,7 +22,7 @@
 
   [구매 페이지]
 
-  [작품 내용 업로드]
+  [작품 내용 업로드](https://github.com/soptart/Server/wiki/%EB%AF%B8%EC%88%A0%EC%9E%91%ED%92%88-%EB%93%B1%EB%A1%9D)
 
   [작품 내용 수정]
 
