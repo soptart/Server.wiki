@@ -13,6 +13,7 @@ Authorization : token
 
 ### 응답바디
 ```json
+{
     "status": 200,
     "message": "전시 입장 성공",
     "data": {
