@@ -3,9 +3,9 @@
 * [로그인](https://github.com/soptart/Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 * [알림]
 * 홈
-  * [오늘의 작품]
-  * [테마의 따른 작품 조회]
-  * [특정 테마 상세 조회]
+  * [오늘의 작품](https://github.com/soptart/Server/wiki/%EC%98%A4%EB%8A%98%EC%9D%98-%EC%9E%91%EA%B0%80-%EC%A1%B0%ED%9A%8C)
+  * [테마의 따른 작품 조회](https://github.com/soptart/Server/wiki/%ED%85%8C%EB%A7%88-%EC%A1%B0%ED%9A%8C)
+  * [특정 테마 상세 조회](https://github.com/soptart/Server/wiki/%ED%85%8C%EB%A7%88-%EC%83%81%EC%84%B8%ED%8E%98%EC%9D%B4%EC%A7%80-t_idx%EB%A1%9C-%EC%A1%B0%ED%9A%8C)
 * 작품 
   * [작품 전체 조회 /최신순]
   * [작품 필터 검색]
