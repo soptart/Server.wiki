@@ -1,4 +1,3 @@
-dayoung [11:32 AM]
 # URI
 
 ## Login
