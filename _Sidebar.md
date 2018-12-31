@@ -1,4 +1,7 @@
 [Home](https://github.com/soptart/Server/wiki)
+
+[URI](https://github.com/soptart/Server/wiki/URI)
+
 <hr>
 
 [로그인*](https://github.com/soptart/Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
