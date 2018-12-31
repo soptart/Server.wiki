@@ -1,3 +1,7 @@
+### Artoo Server 
+
+#### baseUrl: 13.209.128.210:8080/
+
 * [로그인](https://github.com/soptart/Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 * [알림]
 * 홈
