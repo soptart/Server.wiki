@@ -23,6 +23,15 @@
     ]
 }
 ```
+##### 컨텐츠가 없을 때
+
+```
+{
+    "status": 404,
+    "message": "컨텐츠가 존재하지 않습니다.",
+    "data": null
+}
+```
 
 ##### INTERNAL SERVER ERROR
 
