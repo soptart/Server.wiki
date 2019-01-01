@@ -64,5 +64,5 @@
 | 메소드 | 경로                          | 설명                                |
 | ------ | ----------------------------- | ----------------------------------- |
 | Get    | /notice/buys/{user_idx}       | 구매 내역 조회                     |
-| Get    | /notice/sell/{user_idx}       | 판매 내역 조회           |
-| Post   | /notice/buy/{purchase_idx}/comment/{user_idx}    | 후기 작성            |
+| Get    | /notice/sells/{user_idx}       | 판매 내역 조회           |
+| Post   | /notice/buys/{purchase_idx}/comments/{user_idx}    | 후기 작성            |
