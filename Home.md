@@ -16,7 +16,7 @@
   * [작품 내용 업로드](https://github.com/soptart/Server/wiki/%EB%AF%B8%EC%88%A0%EC%9E%91%ED%92%88-%EB%93%B1%EB%A1%9D)
   * [작품 내용 수정](https://github.com/soptart/Server/wiki/%EB%AF%B8%EC%88%A0%EC%9E%91%ED%92%88-%EC%88%98%EC%A0%95)
   * [작품 삭제]
-  * [작품 좋아요/취소]
+  * [작품 좋아요/취소](https://github.com/soptart/Server/wiki/%EC%9E%91%ED%92%88-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%B7%A8%EC%86%8C)
 
 * 댓글
   * [특정 작품 모든 댓글 조회](https://github.com/soptart/Server/wiki/%ED%8A%B9%EC%A0%95-%EB%AF%B8%EC%88%A0%EC%9E%91%ED%92%88%EC%97%90-%ED%95%B4%EB%8B%B9%ED%95%98%EB%8A%94-%EB%AA%A8%EB%93%A0-%EB%8C%93%EA%B8%80-%EC%A1%B0%ED%9A%8C)
