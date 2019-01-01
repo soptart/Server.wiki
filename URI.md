@@ -65,5 +65,5 @@
 | ------ | ----------------------------- | ----------------------------------- |
 | Get    | /notice/buys/{user_idx}       | 구매 내역 조회                     |
 | Get    | /notice/sells/{user_idx}       | 판매 내역 조회           |
+| Delete   | /notice/buys/{purchase_idx}   | 구매 환불            |
 | Post   | /notice/buys/{purchase_idx}/comments/{user_idx}    | 후기 작성            |
-| Delete   | /notice/buys/{purchase_idx}   | 환불            |
