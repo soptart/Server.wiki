@@ -12,7 +12,7 @@
   * [작품 전체 조회 /최신순](https://github.com/soptart/Server/wiki/%EB%AA%A8%EB%93%A0-%EB%AF%B8%EC%88%A0%EC%9E%91%ED%92%88-%EC%A1%B0%ED%9A%8C)
   * [작품 필터 검색]
   * [작품 별 상세보기](https://github.com/soptart/Server/wiki/%ED%8A%B9%EC%A0%95-%EB%AF%B8%EC%88%A0%EC%9E%91%ED%92%88-%EC%A1%B0%ED%9A%8C)
-  * [구매 페이지]
+  * [구매 페이지](https://github.com/soptart/Server/wiki/%EA%B5%AC%EB%A7%A4-%ED%8E%98%EC%9D%B4%EC%A7%80)
   * [작품 내용 업로드](https://github.com/soptart/Server/wiki/%EB%AF%B8%EC%88%A0%EC%9E%91%ED%92%88-%EB%93%B1%EB%A1%9D)
   * [작품 내용 수정](https://github.com/soptart/Server/wiki/%EB%AF%B8%EC%88%A0%EC%9E%91%ED%92%88-%EC%88%98%EC%A0%95)
   * [작품 삭제]
