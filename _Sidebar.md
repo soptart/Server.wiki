@@ -34,7 +34,7 @@
 
   [작품 삭제]
 
-  [작품 좋아요/취소]
+  [작품 좋아요/취소](https://github.com/soptart/Server/wiki/%EC%9E%91%ED%92%88-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%B7%A8%EC%86%8C)
 
 <hr>
 
