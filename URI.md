@@ -63,7 +63,7 @@
 ## Notice
 | 메소드 | 경로                          | 설명                                |
 | ------ | ----------------------------- | ----------------------------------- |
-| Get    | /notice/buys/{user_idx}       | 구매 내역 조회                     |
-| Get    | /notice/sells/{user_idx}       | 판매 내역 조회           |
-| Delete   | /notice/{purchase_idx}/users/{user_idx}  | 구매 환불            |
-| Post   | /notice/buys/{purchase_idx}/comments/{user_idx}    | 후기 작성            |
+| Get    | /notices/buys/{user_idx}       | 구매 내역 조회                     |
+| Get    | /notices/sells/{user_idx}       | 판매 내역 조회           |
+| Delete   | /notices/{purchase_idx}/users/{user_idx}  | 구매 환불            |
+| Post   | /notices/buys/{purchase_idx}/comments/{user_idx}    | 후기 작성            |
