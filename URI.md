@@ -30,7 +30,7 @@
 | Post   | /artworks                                                  | 작품 내용 업로드       |
 | Put    | /artworks/{a_idx}                                      | 작품 내용 수정         |
 | Delete | /artworks/{a_idx}                                      | 작품 삭제              |
-| Get    | /artworks/{a_idx}/likes/{u_idx}                        | 작품 좋아요 조회     |
+| Get    | /artworks/{a_idx}/likes                       | 작품 좋아요 조회     |
 | Post    | /artworks/{a_idx}/likes/{u_idx}                        | 작품 좋아요/취소     |
 
 
