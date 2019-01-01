@@ -67,3 +67,4 @@
 | Get    | /notices/sells/{user_idx}       | 판매 내역 조회           |
 | Delete   | /notices/{purchase_idx}/users/{user_idx}  | 구매 환불            |
 | Post   | /notices/buys/{purchase_idx}/comments/{user_idx}    | 후기 작성            |
+| Get   | /notices/displays/users/{user_idx}    | 전시내역           |
