@@ -44,16 +44,6 @@ Authorization : token
 
 ```json
 {
-    "status": 404,
-    "message": "인증 실패",
-    "data": null
-}
-```
-
-#### 권한이 없을 경우(토큰과 유저인덱스 불일치)
-
-```json
-{
     "status": 401,
     "message": "인증 실패",
     "data": null
