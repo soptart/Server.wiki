@@ -18,6 +18,9 @@
   * [작품 삭제]
   * [작품 좋아요/취소]
 
+* 댓글
+  
+
 * 전시 
   * [전시 메인 - 모든 전시 조회](https://github.com/soptart/Server/wiki/%EC%A0%84%EC%8B%9C%EB%A9%94%EC%9D%B8)
   * [전시장 입장](https://github.com/soptart/Server/wiki/%EC%A0%84%EC%8B%9C%EC%9E%A5-%EC%9E%85%EC%9E%A5)
