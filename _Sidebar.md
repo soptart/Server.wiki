@@ -19,7 +19,7 @@
 
 <hr>
 
-  [작품 전체 조회 /최신순](https://github.com/soptart/Server/wiki/%EB%AA%A8%EB%93%A0-%EB%AF%B8%EC%88%A0%EC%9E%91%ED%92%88-%EC%A1%B0%ED%9A%8C)
+  [작품 전체 조회 /최신순*](https://github.com/soptart/Server/wiki/%EB%AA%A8%EB%93%A0-%EB%AF%B8%EC%88%A0%EC%9E%91%ED%92%88-%EC%A1%B0%ED%9A%8C)
 
 
   [작품 필터 검색]
