@@ -68,3 +68,11 @@
 | Delete   | /notices/{purchase_idx}/users/{user_idx}  | 구매 환불            |
 | Post   | /notices/buys/{purchase_idx}/comments/{user_idx}    | 후기 작성            |
 | Get   | /notices/displays/users/{user_idx}    | 전시내역           |
+
+## Comments
+| 메소드 | 경로                          | 설명                                |
+| ------ | ----------------------------- | ----------------------------------- |
+| Get    | /comments/{a_idx}       | 특정 작품 모든 댓글 조회                     |
+| Post    | /comments       | 특정 미술작품에 댓글 작성        |
+| Put   | /comments/{u_idx}  | 특정 미술작품에 댓글 수정            |
+| Delete   | /comments   | 특정 미술작품에 대한 댓글 삭제          |
