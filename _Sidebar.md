@@ -73,3 +73,5 @@
    [특정 미술작품에 댓글 작성*](https://github.com/soptart/Server/wiki/%ED%8A%B9%EC%A0%95-%EB%AF%B8%EC%88%A0%EC%9E%91%ED%92%88%EC%97%90-%EB%8C%93%EA%B8%80-%EC%9E%91%EC%84%B1)
 
    [특정 미술작품에 댓글 수정*](https://github.com/soptart/Server/wiki/%ED%8A%B9%EC%A0%95-%EB%AF%B8%EC%88%A0%EC%9E%91%ED%92%88%EC%97%90-%EB%8C%93%EA%B8%80-%EC%88%98%EC%A0%95)
+
+   [특정 미술작품에 대한 댓글 삭제*](https://github.com/soptart/Server/wiki/%ED%8A%B9%EC%A0%95-%EB%8C%93%EA%B8%80-%EC%82%AD%EC%A0%9C)
