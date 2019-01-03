@@ -4,7 +4,7 @@
 
 <hr>
 
-[로그인*](https://github.com/soptart/Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
+[로그인](https://github.com/soptart/Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 <hr>
 
 알림
