@@ -38,17 +38,17 @@
 
 <hr>
 
-  [전시 메인 - 모든 전시 조회](https://github.com/soptart/Server/wiki/%EC%A0%84%EC%8B%9C%EB%A9%94%EC%9D%B8)
+  [전시 메인 - 모든 전시 조회 - 1/4 작가이름 리스트 수정 중](https://github.com/soptart/Server/wiki/%EC%A0%84%EC%8B%9C%EB%A9%94%EC%9D%B8)
 
-  [전시장 입장](https://github.com/soptart/Server/wiki/%EC%A0%84%EC%8B%9C%EC%9E%A5-%EC%9E%85%EC%9E%A5)
+  [전시장 입장 - 삭제 예정ㅠ](https://github.com/soptart/Server/wiki/%EC%A0%84%EC%8B%9C%EC%9E%A5-%EC%9E%85%EC%9E%A5) 
 
-  [전시관람](https://github.com/soptart/Server/wiki/%EC%A0%84%EC%8B%9C%EA%B4%80%EB%9E%8C)
+  [전시관람*](https://github.com/soptart/Server/wiki/%EC%A0%84%EC%8B%9C%EA%B4%80%EB%9E%8C)
 
-  [전시신청서](https://github.com/soptart/Server/wiki/%EC%A0%84%EC%8B%9C-%EC%8B%A0%EC%B2%AD%EC%84%9C-%EC%A1%B0%ED%9A%8C)
+  [전시신청서*](https://github.com/soptart/Server/wiki/%EC%A0%84%EC%8B%9C-%EC%8B%A0%EC%B2%AD%EC%84%9C-%EC%A1%B0%ED%9A%8C)
 
-  [전시신청](https://github.com/soptart/Server/wiki/%EC%A0%84%EC%8B%9C%EC%8B%A0%EC%B2%AD)
+  [전시신청*](https://github.com/soptart/Server/wiki/%EC%A0%84%EC%8B%9C%EC%8B%A0%EC%B2%AD)
 
-  [전시신청 취소](https://github.com/soptart/Server/wiki/%EC%A0%84%EC%8B%9C%EC%8B%A0%EC%B2%AD-%EC%B7%A8%EC%86%8C)
+  [전시신청 취소*](https://github.com/soptart/Server/wiki/%EC%A0%84%EC%8B%9C%EC%8B%A0%EC%B2%AD-%EC%B7%A8%EC%86%8C)
 
 <hr>
 
