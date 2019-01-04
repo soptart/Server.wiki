@@ -66,6 +66,14 @@
 
 <hr>
 
+  * [구매 내역 조회](https://github.com/soptart/Server/wiki/%EA%B5%AC%EB%A7%A4-%EB%82%B4%EC%97%AD-%EC%A1%B0%ED%9A%8C)*
+  * [판매 내역 조회](https://github.com/soptart/Server/wiki/%ED%8C%90%EB%A7%A4-%EB%82%B4%EC%97%AD-%EC%A1%B0%ED%9A%8C)*
+  * [구매 환불]()
+  * [후기 작성]()
+  * [전시내역](https://github.com/soptart/Server/wiki/%EC%A0%84%EC%8B%9C%EB%82%B4%EC%97%AD)
+
+<hr> 
+
    [특정 작품 모든 댓글 조회*](https://github.com/soptart/Server/wiki/%ED%8A%B9%EC%A0%95-%EB%AF%B8%EC%88%A0%EC%9E%91%ED%92%88%EC%97%90-%ED%95%B4%EB%8B%B9%ED%95%98%EB%8A%94-%EB%AA%A8%EB%93%A0-%EB%8C%93%EA%B8%80-%EC%A1%B0%ED%9A%8C)
 
    [특정 미술작품에 댓글 작성*](https://github.com/soptart/Server/wiki/%ED%8A%B9%EC%A0%95-%EB%AF%B8%EC%88%A0%EC%9E%91%ED%92%88%EC%97%90-%EB%8C%93%EA%B8%80-%EC%9E%91%EC%84%B1)
