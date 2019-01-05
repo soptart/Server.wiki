@@ -58,7 +58,7 @@
 
   [거래 후기 조회*](https://github.com/soptart/Server/wiki/%ED%9A%8C%EC%9B%90-%ED%9B%84%EA%B8%B0-%EC%A1%B0%ED%9A%8C)
 
-  [회원 가입](https://github.com/soptart/Server/wiki/%ED%9A%8C%EC%9B%90-%EA%B0%80%EC%9E%85)
+  [회원 가입*](https://github.com/soptart/Server/wiki/%ED%9A%8C%EC%9B%90-%EA%B0%80%EC%9E%85)
 
   [유저 소개란 삽입/수정*](https://github.com/soptart/Server/wiki/%ED%9A%8C%EC%9B%90-%EC%86%8C%EA%B0%9C-%EC%88%98%EC%A0%95)
 
