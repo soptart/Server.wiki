@@ -1,7 +1,6 @@
 ### Artoo Server 
 
 * [로그인](https://github.com/soptart/Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
-* [알림]
 * 홈
   * [오늘의 작품 조회](https://github.com/soptart/Server/wiki/%EC%98%A4%EB%8A%98%EC%9D%98-%EC%9E%91%ED%92%88-%EC%A1%B0%ED%9A%8C)
   * [테마의 따른 작품 조회](https://github.com/soptart/Server/wiki/%ED%85%8C%EB%A7%88-%EC%A1%B0%ED%9A%8C)
