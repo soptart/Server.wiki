@@ -19,6 +19,10 @@
 
   [작품 전체 조회 /최신순*](https://github.com/soptart/Server/wiki/%EB%AA%A8%EB%93%A0-%EB%AF%B8%EC%88%A0%EC%9E%91%ED%92%88-%EC%A1%B0%ED%9A%8C)
 
+  [작품 전체 조회(a_idx, pic_url만 받기)/최신순*](https://github.com/soptart/Server/wiki/%EB%AA%A8%EB%93%A0-%EB%AF%B8%EC%88%A0%EC%9E%91%ED%92%88-%EC%A1%B0%ED%9A%8C(a_idx,-pic_url%EB%A7%8C-%EB%B0%9B%EA%B8%B0))
+
+
+
 
   [작품 필터 검색*](https://github.com/soptart/Server/wiki/%EC%9E%91%ED%92%88-%ED%95%84%ED%84%B0-%EA%B2%80%EC%83%89)
 
