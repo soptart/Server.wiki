@@ -30,7 +30,7 @@
 
   [작품 내용 수정](https://github.com/soptart/Server/wiki/%EB%AF%B8%EC%88%A0%EC%9E%91%ED%92%88-%EC%88%98%EC%A0%95)
 
-  [작품 삭제] (https://github.com/soptart/Server/wiki/%ED%8A%B9%EC%A0%95-%EB%AF%B8%EC%88%A0%EC%9E%91%ED%92%88-%EC%82%AD%EC%A0%9C)
+  [작품 삭제](https://github.com/soptart/Server/wiki/%ED%8A%B9%EC%A0%95-%EB%AF%B8%EC%88%A0%EC%9E%91%ED%92%88-%EC%82%AD%EC%A0%9C)
 
   [작품 좋아요/취소](https://github.com/soptart/Server/wiki/%EC%9E%91%ED%92%88-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%B7%A8%EC%86%8C)
 
