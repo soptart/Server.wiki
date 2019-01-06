@@ -38,6 +38,7 @@
   
   * [회원 정보 조회](https://github.com/soptart/Server/wiki/%ED%9A%8C%EC%9B%90-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
   * [회원 정보 수정](https://github.com/soptart/Server/wiki/%ED%9A%8C%EC%9B%90-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95)
+  * [회원 비밀번호 수정](https://github.com/soptart/Server/wiki/%ED%9A%8C%EC%9B%90-%EB%B9%84%EB%B0%80-%EB%B2%88%ED%98%B8-%EC%88%98%EC%A0%95)
   
 
 
