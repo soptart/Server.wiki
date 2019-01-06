@@ -35,6 +35,10 @@
   * [거래 후기 조회](https://github.com/soptart/Server/wiki/%ED%9A%8C%EC%9B%90-%ED%9B%84%EA%B8%B0-%EC%A1%B0%ED%9A%8C)
   * [회원 가입](https://github.com/soptart/Server/wiki/%ED%9A%8C%EC%9B%90-%EA%B0%80%EC%9E%85)
   * [유저 소개란 삽입/수정](https://github.com/soptart/Server/wiki/%ED%9A%8C%EC%9B%90-%EC%86%8C%EA%B0%9C-%EC%88%98%EC%A0%95)
+  
+  * [회원 정보 조회](https://github.com/soptart/Server/wiki/%ED%9A%8C%EC%9B%90-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
+  
+
 
 * 알림
   * [구매 내역 조회](https://github.com/soptart/Server/wiki/%EA%B5%AC%EB%A7%A4-%EB%82%B4%EC%97%AD-%EC%A1%B0%ED%9A%8C)
