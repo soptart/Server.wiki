@@ -47,7 +47,8 @@
   * [판매 내역 조회](https://github.com/soptart/Server/wiki/%ED%8C%90%EB%A7%A4-%EB%82%B4%EC%97%AD-%EC%A1%B0%ED%9A%8C)
   * [후기 작성](https://github.com/soptart/Server/wiki/%ED%9B%84%EA%B8%B0-%EC%9E%91%EC%84%B1)
   * [전시내역](https://github.com/soptart/Server/wiki/%EC%A0%84%EC%8B%9C%EB%82%B4%EC%97%AD)
-  * [거래취소]()
+  * [전시신청 취소](https://github.com/soptart/Server/wiki/%EC%A0%84%EC%8B%9C%EC%8B%A0%EC%B2%AD-%EC%B7%A8%EC%86%8C)
+
 
 <hr>
 
