@@ -56,7 +56,6 @@
 
   [전시신청 취소* - 다영](https://github.com/soptart/Server/wiki/%EC%A0%84%EC%8B%9C%EC%8B%A0%EC%B2%AD-%EC%B7%A8%EC%86%8C)
 
-  [구매 환불 - 상윤] () 
 
 <hr>
 
