@@ -59,9 +59,9 @@
 
 <hr>
 
-  [회원 작품 조회* - 정빈](https://github.com/soptart/Server/wiki/%ED%9A%8C%EC%9B%90-%EA%B0%9C%EC%9D%B8-%EC%9E%91%ED%92%88-%EC%A1%B0%ED%9A%8C)
+  [회원 작품 조회* - 상윤](https://github.com/soptart/Server/wiki/%ED%9A%8C%EC%9B%90-%EA%B0%9C%EC%9D%B8-%EC%9E%91%ED%92%88-%EC%A1%B0%ED%9A%8C)
 
-  [저장(좋아요) 작품 조회* - 정빈](https://github.com/soptart/Server/wiki/%ED%9A%8C%EC%9B%90-%EC%A0%80%EC%9E%A5(%EC%A2%8B%EC%95%84%EC%9A%94)-%EA%B7%B8%EB%A6%BC-%EC%A1%B0%ED%9A%8C)
+  [저장(좋아요) 작품 조회* - 상윤](https://github.com/soptart/Server/wiki/%ED%9A%8C%EC%9B%90-%EC%A0%80%EC%9E%A5(%EC%A2%8B%EC%95%84%EC%9A%94)-%EA%B7%B8%EB%A6%BC-%EC%A1%B0%ED%9A%8C)
 
   [거래 작품 조회* - 상윤](https://github.com/soptart/Server/wiki/%ED%9A%8C%EC%9B%90-%EA%B5%AC%EB%A7%A4-%ED%8C%90%EB%A7%A4-%EC%9E%91%ED%92%88-%EC%A1%B0%ED%9A%8C)
 
@@ -69,7 +69,7 @@
 
   [회원 가입* - 상윤 다영](https://github.com/soptart/Server/wiki/%ED%9A%8C%EC%9B%90-%EA%B0%80%EC%9E%85)
 
-  [회원 소개란 삽입/수정* - 정빈](https://github.com/soptart/Server/wiki/%ED%9A%8C%EC%9B%90-%EC%86%8C%EA%B0%9C-%EC%88%98%EC%A0%95)
+  [회원 소개란 삽입/수정* - 상윤](https://github.com/soptart/Server/wiki/%ED%9A%8C%EC%9B%90-%EC%86%8C%EA%B0%9C-%EC%88%98%EC%A0%95)
 
   [회원 정보 조회* - 상윤](https://github.com/soptart/Server/wiki/%ED%9A%8C%EC%9B%90-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
 
