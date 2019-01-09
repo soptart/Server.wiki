@@ -86,7 +86,7 @@
 
   [판매 내역 조회- 다영](https://github.com/soptart/Server/wiki/%ED%8C%90%EB%A7%A4-%EB%82%B4%EC%97%AD-%EC%A1%B0%ED%9A%8C)
 
-  [후기 작성 - 정빈](https://github.com/soptart/Server/wiki/%ED%9B%84%EA%B8%B0-%EC%9E%91%EC%84%B1)
+  [후기 작성 - 정빈(p_state체크 결제 전 작성 안되게)](https://github.com/soptart/Server/wiki/%ED%9B%84%EA%B8%B0-%EC%9E%91%EC%84%B1)
 
   [전시내역- 다영](https://github.com/soptart/Server/wiki/%EC%A0%84%EC%8B%9C%EB%82%B4%EC%97%AD)
 
