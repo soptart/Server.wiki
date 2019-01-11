@@ -81,3 +81,14 @@
 | Post    | /comments       | 특정 미술작품에 댓글 작성        |
 | Put   | /comments/{u_idx}  | 특정 미술작품에 댓글 수정            |
 | Delete   | /comments/{c_idx}   | 특정 미술작품에 대한 댓글 삭제          |
+
+## Admin
+| 메소드 | 경로                          | 설명                                |
+| ------ | ----------------------------- | ----------------------------------- |
+| Post | /admin/login      | 관리자 로그인                    |
+| Get    | /admin/users      | 유저 ID로 거래 내역 요청       |
+| Get   | /admin/users/{p_idx} | 특정 인덱스에 해당하는 구매 내역 호출          |
+| Post   | /admin/users/{p_idx}  | 특정 인덱스에 해당하는 구매 내역 등록   |
+| Get   | /admin/displays  | 모든 전시회 반환        |
+| Get   | /admin/displays/{display_idx}  | 전시 신청 작품 목룍 조회       |
+| Delete   | /admin/discontents/{displayContent_idx}  |  전시 신청 작품 삭제      |
