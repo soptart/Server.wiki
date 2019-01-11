@@ -18,11 +18,11 @@
 
 | 메소드 | 경로                                                    | 설명                   |
 | ------ | ------------------------------------------------------- | ---------------------- |
-| Get    | /artworks                                                  | 작품 전체 조회 /최신순 |
-| Get    | /artworks?size={work_size}&category={category}&form={form} | 작품 필터 검색         |
-| Get    | /artworks/{a_idx}                                      | 작품 별 상세보기       |
-| Get    | /artworks/{a_idx}/purchases                             | 구매 페이지            |
-| Post   | /artworks                                                  | 작품 내용 업로드       |
+| Get    | /artworks/load/{a_idx}                                                | 미술작품 전체 불러오기(15개씩 잘라서 줌) |
+| Get    | /artworksmini/load/{a_idx} | 미술작품 전체 인덱스랑 url만 불러오기(15개씩)         |
+| Get    | /artworks                                      | 작품 전체 불러오기       |
+| Get    | /artworksmini                             | 작품 전체 불러오기(15개씩)            |
+| Get   | /artworks/{a_idx}                                                  | 작품 내용 업로드       |
 | Put    | /artworks/{a_idx}                                      | 작품 내용 수정         |
 | Delete | /artworks/{a_idx}                                      | 작품 삭제              |
 | Get    | /artworks/{a_idx}/likes                       | 작품 좋아요 조회     |
