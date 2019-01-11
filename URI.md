@@ -10,7 +10,7 @@
 | ------ | ------------------------------- | --------------------- |
 | Get    | /today                          | 오늘의 작품           |
 | Get    | /themes                         | 테마에 따른 작품 조회 |
-| Get    | /themes/details?tag={short_tag} | 특정 테마 상세 조회   |
+| Get    | /themes/details/{t_idx}  | 특정 테마 상세 조회   |
 
 
 
@@ -18,15 +18,20 @@
 
 | 메소드 | 경로                                                    | 설명                   |
 | ------ | ------------------------------------------------------- | ---------------------- |
-| Get    | /artworks/load/{a_idx}                                                | 미술작품 전체 불러오기(15개씩 잘라서 줌) |
+| Get    | /artworks/load/{a_idx}                                | 미술작품 전체 불러오기(15개씩) |
 | Get    | /artworksmini/load/{a_idx} | 미술작품 전체 인덱스랑 url만 불러오기(15개씩)         |
 | Get    | /artworks                                      | 작품 전체 불러오기       |
-| Get    | /artworksmini                             | 작품 전체 불러오기(15개씩)            |
-| Get   | /artworks/{a_idx}                                                  | 작품 내용 업로드       |
-| Put    | /artworks/{a_idx}                                      | 작품 내용 수정         |
-| Delete | /artworks/{a_idx}                                      | 작품 삭제              |
-| Get    | /artworks/{a_idx}/likes                       | 작품 좋아요 조회     |
-| Post    | /artworks/{a_idx}/likes/{u_idx}                        | 작품 좋아요/취소     |
+| Get    | /artworksmini                             |미술작품 전체 인덱스랑 url만 불러오기         |
+| Get   | /artworks/{a_idx}                           | 미술작품 조회     |
+| Get |  /artworks/{a_idx}/purchases    |  미술작품 구매(GET)|
+| Post |    /artworks/{a_idx}/purchases/{u_idx}         |미술작품 구매(POST)  |
+| Post  | artworks  | 미술 작품 작성 | 
+| Put    | /artworks/{a_idx}                                      | 미술 작품 내용 수정         |
+| Delete | /artworks/delete/{a_idx}                                     | 작품 삭제              |
+| Get |  /artworks/filter/{a_idx} | 미술 작품 필터 | 
+| Get |  /artworks/filter   | 미술 작품 필터 (15개 페이징) | 
+| Get    | /artworks/{a_idx}/likes                      | 작품 좋아요 조회     |
+| Post    | /artworks/{a_idx}/likes/{u_idx}                       | 작품 좋아요/취소     |
 
 
 ## Display
