@@ -7,6 +7,9 @@
 (상윤)
 [로그인*](https://github.com/soptart/Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 
+[카카오 로그인 - 정빈](https://github.com/soptart/Server/wiki/kakao-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
+
+[카카오 회원가입 - 정빈](https://github.com/soptart/Server/wiki/kakao-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
 
 <hr>
 (나연)
