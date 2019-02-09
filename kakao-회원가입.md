@@ -19,7 +19,7 @@ Naver = 2
 ```
 {
 	"accessToken":"dsaufoiasdwtdsa",
-	"loginType":1
+	"u_type":1
 }
 
 ```
