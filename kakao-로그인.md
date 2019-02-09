@@ -36,3 +36,16 @@ Naver = 2
         "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJEb0lUU09QVCIsInVzZXJfaWR4IjoxLCJleHAiOjE1NDkxNzUyMTh9.pw9l6DZ3ihePbkR-BPlfQTZzrOGWpfzoSMTfu7SB4QQ"
     }
 }
+```
+
+#### 로그인 실패( 아직 이 카카오 계정으로 아투에 가입한 회원이 없음)
+```
+{
+    {
+    "status": 404,
+    "message": "로그인 실패",
+    "len": 0,
+    "data": null
+    }
+}
+```
