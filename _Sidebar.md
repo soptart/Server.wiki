@@ -22,7 +22,7 @@
 
 <hr>
 
-  [작품 전체 조회 /최신순* - 정빈](https://github.com/soptart/Server/wiki/%EB%AA%A8%EB%93%A0-%EB%AF%B8%EC%88%A0%EC%9E%91%ED%92%88-%EC%A1%B0%ED%9A%8C)
+  [작품 전체 조회 2.11수정- 다영 /최신순,높은가격순, 낮은 가격순, 인기순- 정빈](https://github.com/soptart/Server/wiki/%EB%AA%A8%EB%93%A0-%EB%AF%B8%EC%88%A0%EC%9E%91%ED%92%88-%EC%A1%B0%ED%9A%8C)
 
   [작품 전체 조회(a_idx, pic_url만 받기)/최신순* - 정빈](https://github.com/soptart/Server/wiki/%EB%AA%A8%EB%93%A0-%EB%AF%B8%EC%88%A0%EC%9E%91%ED%92%88-%EC%A1%B0%ED%9A%8C(a_idx,-pic_url%EB%A7%8C-%EB%B0%9B%EA%B8%B0))
 
