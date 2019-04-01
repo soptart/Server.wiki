@@ -19,7 +19,8 @@ Naver = 2
 ```
 {
 	"accessToken":"dsaufoiasdwtdsa",
-	"u_type":1
+	"u_type": 1
+        "u_email" : "winnery93@gmail.com" // 미입력시 공백으로 프로필에 삽입
 }
 
 ```
@@ -32,5 +33,15 @@ Naver = 2
 {
     "status": 201,
     "message": "회원가입 성공",
+    "data": null
+}
+
+#### 토큰 값 오류
+
+```
+{
+    "status": 404,
+    "message": "회원을 찾을 수 없습니다.",
+    "len": 0,
     "data": null
 }
